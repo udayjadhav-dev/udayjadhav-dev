@@ -10,4 +10,4 @@ Interests: energy-efficient LLM inference, quantization, edge/on-device ML syste
 
 ## Tools
 
-Python, PyTorch, TorchAO, Hugging Face Transformers, llama.cpp, macOS powermetrics and macmon, Git
+Python, llama.cpp, macOS powermetrics and macmon, Git.
